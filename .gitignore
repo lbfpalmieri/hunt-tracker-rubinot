@@ -36,3 +36,8 @@ supabase/.temp
 local-db/supabase/.temp
 local-db/supabase/.branches
 local-db/supabase/snippets
+
+# Arquivos locais do Claude Code (as skills e agentes em .claude/ entram no repo)
+.claude/settings.local.json
+.claude/launch.json
+.claude/worktrees/

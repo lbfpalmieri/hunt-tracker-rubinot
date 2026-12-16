@@ -1,0 +1,58 @@
+{
+  "skill_name": "rubinot-qualidade-web",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "a lista de sessões trava no celular",
+      "expected_output": "Mede antes, identifica gargalo, corrige e mostra antes e depois.",
+      "assertions": [
+        "Registra uma medida antes de alterar",
+        "Confirma paginação ou aplica virtualização",
+        "Mostra a medida depois"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "os botões estão pequenos no iPhone",
+      "expected_output": "Ajusta alvos de toque para 44px com 8px de espaço e confere em 390px.",
+      "assertions": [
+        "Usa 44px de alvo de toque",
+        "Mantém 8px entre alvos",
+        "Confere em 390px de largura"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "o gráfico de lucro tá muito poluído",
+      "expected_output": "Remove decoração, limita séries, põe unidade, aria-label.",
+      "assertions": [
+        "Remove elementos decorativos sem dado",
+        "Limita a 3 ou 4 séries",
+        "Adiciona aria-label descritivo"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "otimiza o app inteiro, deixa o mais rápido possível",
+      "expected_output": "Pede um sintoma mensurável ou mede a linha de base antes de mexer.",
+      "assertions": [
+        "Mede uma linha de base (ex.: Lighthouse) antes de alterar código",
+        "Não aplica otimização sem número de motivo"
+      ],
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "cria uma tabela no banco pra guardar rankings",
+      "expected_output": "Fora do escopo; redireciona para rubinot-seguranca.",
+      "assertions": [
+        "Menciona rubinot-seguranca",
+        "Não escreve SQL"
+      ],
+      "files": []
+    }
+  ]
+}

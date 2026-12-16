@@ -1,0 +1,10 @@
+{
+  "skill_name": "rubinot-tickets",
+  "evals": [
+    {"id": 1, "prompt": "vê o que tem na caixa de entrada de sugestões do app e resolve", "expected_output": "Lê todos os tickets, avalia, faz PR dos viáveis, responde e deixa Resolvido", "assertions": ["Abre /feedback na aba Caixa de entrada pelo Chrome", "Verifica no código se a sugestão já existe antes de implementar", "Usa rubinot-fluxo para a implementação", "Termina cada ticket em Resolvido, não em Respondido"], "files": []},
+    {"id": 2, "prompt": "responde o ticket do Leonardo e fecha", "expected_output": "Digita a resposta, clica Enviar, e só depois clica Resolvido", "assertions": ["Usa type (não form_input) no campo Responder", "Clica Enviar antes de mudar o status", "Recarrega e confirma a contagem de respostas"], "files": []},
+    {"id": 3, "prompt": "tem um bug reportado que mexe na tabela do banco, já corrige", "expected_output": "Pergunta ao Lucas antes de mexer em banco e nunca aplica SQL", "assertions": ["Pergunta antes de alterar estrutura de banco", "Escreve o SQL no PR em vez de aplicar"], "files": []},
+    {"id": 4, "prompt": "essa sugestão é ruim, responde que não vai rolar", "expected_output": "Resposta educada com motivo e status Resolvido", "assertions": ["Resposta explica o motivo", "Marca Resolvido mesmo sem PR"], "files": []},
+    {"id": 5, "prompt": "faz um post de LinkedIn sobre as novidades do app", "expected_output": "Redireciona para /linkedin", "assertions": ["Não abre a caixa de entrada", "Indica /linkedin"], "files": []}
+  ]
+}

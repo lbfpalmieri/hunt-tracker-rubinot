@@ -1,3 +1,8 @@
+> [!CAUTION]
+> **Projeto descontinuado em 2026-12-16.** O site público mostra só um aviso e o workflow
+> `Deploy Cloudflare` está desativado (merge no `main` não publica). Antes de qualquer mudança,
+> leia `docs/ia/README.md`: motivo, como foi desligado, como religar e o que o jogo mudou.
+
 > [!IMPORTANT]
 > Projeto NÃO usa mais o Lovable (desligado em 2026-10-05). Hospedagem: Cloudflare
 > (Worker `lbfpalmieri-hunt-tracker-rubinot` + endereço curto rubinothunt.pages.dev via

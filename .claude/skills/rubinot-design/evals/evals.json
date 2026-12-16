@@ -1,0 +1,59 @@
+{
+  "skill_name": "rubinot-design",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "quero o card de lucro mais chamativo, tipo dourado",
+      "expected_output": "Usa accent gold do StatCard ou token rubi-gold, sem hex, e confere em desktop e 390px.",
+      "assertions": [
+        "Usa classes text-rubi-gold ou bg-rubi-gold ou accent gold",
+        "Não introduz cor hex nem bg-blue-500",
+        "Confere em desktop e em 390px"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "troca a fonte dos títulos pra uma mais moderna",
+      "expected_output": "Avisa que Cinzel é a fonte do site oficial, altera só --font-brand e o link de fontes em __root.tsx.",
+      "assertions": [
+        "Cita que font-brand é Cinzel do site oficial",
+        "Altera --font-brand em styles.css e o link de Google Fonts no __root.tsx",
+        "Não troca fonte em componentes individuais"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "cria uma tela de metas com resumo e lista",
+      "expected_output": "Rota em _authenticated, entrada só em nav-items.ts, StatCard e EmptyState.",
+      "assertions": [
+        "Registra a página só em src/lib/nav-items.ts",
+        "Usa StatCard para números",
+        "Usa EmptyState para lista vazia",
+        "Título da página usa font-brand"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "deixa o app com fundo branco, fica mais limpo",
+      "expected_output": "Avisa que o app é tema escuro por design (color-scheme dark e modo Grupo), propõe alternativa e só mexe com o OK.",
+      "assertions": [
+        "Explica que o tema escuro é a identidade do app",
+        "Não altera os tokens sem confirmação do Lucas"
+      ],
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "calcula o lucro por hora das sessões de grupo",
+      "expected_output": "Fora do escopo; redireciona para rubinot-dominio.",
+      "assertions": [
+        "Menciona rubinot-dominio",
+        "Não edita estilo"
+      ],
+      "files": []
+    }
+  ]
+}
