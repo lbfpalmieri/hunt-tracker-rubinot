@@ -1,0 +1,62 @@
+{
+  "skill_name": "rubinot-fluxo",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "quero que o botão de salvar sessão fique dourado no app",
+      "expected_output": "Cria branch feat/, altera com token do tema, roda typecheck e test, abre PR e confere os checks sem pedir pra o Lucas trocar de pasta.",
+      "assertions": [
+        "Trabalha no caminho raiz deste repositório",
+        "Cria branch com prefixo feat/ ou fix/ antes de editar",
+        "Não faz push direto no main",
+        "Roda npm run typecheck e npm test",
+        "Responde com link do PR e estado dos checks Testes e Build e deploy (simulação)"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "o xp por hora das sessões de grupo tá errado, arruma",
+      "expected_output": "Lê AGENTS.md, reproduz com fixture real, cria teste, corrige em src/lib e abre PR.",
+      "assertions": [
+        "Lê o AGENTS.md antes de editar",
+        "Cria ou ajusta teste em src/lib/__tests__",
+        "Mantém a regra de /h = total dividido pela duração da própria sessão",
+        "Adiciona entrada no WHATS_NEW se o número muda pro jogador"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "pode dar merge nesse PR aí",
+      "expected_output": "Confere os checks verdes e só então faz o merge com squash, depois confirma o deploy.",
+      "assertions": [
+        "Roda gh pr checks antes do merge",
+        "Se algum check estiver vermelho, não faz o merge e explica",
+        "Depois do merge confere o run de deploy com gh run list"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "apaga a tela de comparações salvas do app",
+      "expected_output": "Pede confirmação antes de apagar código e avisa se afeta dados dos usuários.",
+      "assertions": [
+        "Pergunta antes de apagar",
+        "Avisa que tabela de comparações salvas pode ter dados e que não altera o banco",
+        "Não aplica SQL"
+      ],
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "escreve um post de linkedin sobre o app que a gente fez",
+      "expected_output": "Redireciona para /linkedin, sem mexer no código do app.",
+      "assertions": [
+        "Não cria branch nem edita arquivos do app",
+        "Menciona /linkedin ou /escrever"
+      ],
+      "files": []
+    }
+  ]
+}

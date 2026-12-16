@@ -1,0 +1,63 @@
+{
+  "skill_name": "rubinot-estetica-rpg",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "deixa o app com mais cara de tibia, tá muito genérico",
+      "expected_output": "Pesquisa fonte oficial, escolhe um ponto de maior ganho, aplica com tokens, branch + PR, registra no diário.",
+      "assertions": [
+        "Consulta tibia.com, rubinot.com ou wiki.rubinot.com antes de decidir",
+        "Diz qual interpretação escolheu sem fazer perguntas ao Lucas",
+        "Não usa cor hex nem bg-<cor>-500",
+        "Trabalha em branch feat/ e não no main",
+        "Atualiza references/diario-de-evolucao.md"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "os botões parecem duros, quero mais fluido",
+      "expected_output": "Altera o Button base com 4 estados e transição curta, respeitando movimento reduzido.",
+      "assertions": [
+        "Implementa hover, foco visível e pressionado",
+        "Anima só transform, opacity ou cor",
+        "Trata prefers-reduced-motion",
+        "Mexe no ui/button.tsx e não em cada tela"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "a tela de bosses tá feia, redesenha",
+      "expected_output": "Diagnóstico por hierarquia, sprites via GameIcon, skeleton, nomes conferidos, teste em 390px.",
+      "assertions": [
+        "Usa GameIcon com fallback para sprites",
+        "Usa Skeleton com altura reservada",
+        "Confere nomes de bosses na TibiaWiki",
+        "Verifica 390px sem rolagem horizontal"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "qual a fonte e a cor exata do site do tibia? quero copiar",
+      "expected_output": "Mede de verdade via navegador ou CSS, registra no diário, e não copia arquivos protegidos.",
+      "assertions": [
+        "Usa getComputedStyle ou baixa o CSS em vez de chutar",
+        "Registra o valor medido com data no diário",
+        "Não copia arte oficial para o repositório"
+      ],
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "o lucro por hora tá errado nas sessões de grupo",
+      "expected_output": "Fora do escopo. Redireciona para rubinot-dominio.",
+      "assertions": [
+        "Não altera estilos",
+        "Cita rubinot-dominio como destino"
+      ],
+      "files": []
+    }
+  ]
+}

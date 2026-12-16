@@ -1,0 +1,58 @@
+{
+  "skill_name": "rubinot-engenharia",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "o código do parser tá uma bagunça, organiza ele",
+      "expected_output": "Confirma testes verdes, refatora em passos pequenos sem mudar comportamento, em commit separado.",
+      "assertions": [
+        "Roda npm test antes de mexer e depois de mexer",
+        "Não altera o comportamento (nenhum teste é modificado para passar)",
+        "Faz a arrumação em commit ou PR separado de qualquer mudança de comportamento"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "acho que o lucro tá calculando errado quando a hunt tem prejuízo",
+      "expected_output": "Cria teste que falha com fixture real, corrige o mínimo e mostra que o teste passa.",
+      "assertions": [
+        "Escreve o teste antes da correção e mostra que falhou",
+        "Nome do teste descreve o comportamento em português",
+        "Roda npm run typecheck e npm test no final"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "essa tela copia os dados do servidor pra um estado e fica desatualizada",
+      "expected_output": "Troca a cópia em useState pelo dado do TanStack Query e invalida a query ao salvar.",
+      "assertions": [
+        "Usa useQuery ou o dado já existente em vez de useState copiado",
+        "Invalida a query depois de salvar",
+        "Não adiciona useEffect novo para sincronizar"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "cria um hook genérico pra tudo que for lista, vai que a gente precisa",
+      "expected_output": "Recusa abstração prematura e explica a regra dos 3 usos reais.",
+      "assertions": [
+        "Não cria abstração sem pelo menos 3 usos reais",
+        "Explica o motivo em linguagem simples"
+      ],
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "muda a cor dos botões pra dourado",
+      "expected_output": "Fora do escopo; redireciona para rubinot-design.",
+      "assertions": [
+        "Menciona rubinot-design",
+        "Não edita código de lógica"
+      ],
+      "files": []
+    }
+  ]
+}

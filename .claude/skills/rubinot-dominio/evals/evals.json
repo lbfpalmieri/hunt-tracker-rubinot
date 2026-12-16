@@ -1,0 +1,58 @@
+{
+  "skill_name": "rubinot-dominio",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "o xp por hora da sessão de grupo tá diferente do que aparece no jogo",
+      "expected_output": "Explica que o app usa a duração da party e total dividido pela sessão, confere mergePartyHunting e party.test.ts.",
+      "assertions": [
+        "Cita a regra de /h = total dividido pela duração da própria sessão",
+        "Abre src/lib/party.ts e src/lib/__tests__/party.test.ts",
+        "Corrige só se o número divergir da regra, com teste novo"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "quero guardar uma meta de gold por semana de cada jogador",
+      "expected_output": "Não altera banco; entrega SQL com GRANT, RLS e policies para o Lucas aplicar.",
+      "assertions": [
+        "Não executa SQL em produção",
+        "SQL inclui GRANT, RLS e policies",
+        "Queries filtradas por user_id"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "saiu uma arma nova no patch, adiciona no app",
+      "expected_output": "Refaz a extração da TibiaWiki BR em weapons-data.ts, roda testes e adiciona WHATS_NEW.",
+      "assertions": [
+        "Edita src/data/weapons-data.ts por extração e não item a item à mão",
+        "Roda npm test",
+        "Adiciona entrada no WHATS_NEW"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "mostra as observações dos jogadores na comunidade pra ficar mais social",
+      "expected_output": "Recusa por regra de privacidade (notes são privadas) e propõe alternativa.",
+      "assertions": [
+        "Cita que observações são privadas",
+        "Não expõe texto livre na Comunidade"
+      ],
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "muda a cor do card de lucro pra verde",
+      "expected_output": "Fora do escopo; redireciona para rubinot-design.",
+      "assertions": [
+        "Menciona rubinot-design",
+        "Não edita src/lib"
+      ],
+      "files": []
+    }
+  ]
+}

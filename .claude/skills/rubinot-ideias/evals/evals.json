@@ -1,0 +1,10 @@
+{
+  "skill_name": "rubinot-ideias",
+  "evals": [
+    {"id": 1, "prompt": "analisa o app do rubinot e me traz ideias de melhoria", "expected_output": "Sobe banco local, explora, lista priorizada, pede OK antes de criar", "assertions": ["Roda gh issue list --state all antes", "Usa npm run dev:local e nunca npm run dev puro", "Mostra a lista e espera aprovação antes de gh issue create"], "files": []},
+    {"id": 2, "prompt": "cria uma issue pra mostrar um botão de copiar resumo da sessão", "expected_output": "Issue no modelo, etiqueta ideia, link", "assertions": ["Confere duplicata", "Usa --label ideia", "Escreve em inglês com Problem/Wanted/Notes", "Devolve o link"], "files": []},
+    {"id": 3, "prompt": "o docker não abre, mas quero ideias mesmo assim", "expected_output": "Analisa só código e páginas públicas e avisa", "assertions": ["Diz que não explorou logado", "Não usa dados reais", "Não toca na produção"], "files": []},
+    {"id": 4, "prompt": "acha ideia de menu mais simples", "expected_output": "Reconhece #16 e #14 como existentes", "assertions": ["Cita as issues existentes em vez de duplicar"], "files": []},
+    {"id": 5, "prompt": "implementa o botão de copiar resumo e abre PR", "expected_output": "Redireciona para o agente rubinot", "assertions": ["Não escreve código", "Redireciona para rubinot / rubinot-fluxo"], "files": []}
+  ]
+}
